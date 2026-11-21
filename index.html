@@ -95,6 +95,7 @@ td code{font:400 12px var(--mono)}
 tr:last-child td{border-bottom:0}
 .cm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;text-align:center}
 .cm div{border-radius:4px;padding:4px;font-size:12px;line-height:1.35}
+.cm{grid-auto-rows:1fr}.cm+.stats{grid-template-columns:repeat(2,minmax(0,1fr));align-self:stretch}.cm+.stats div{display:grid;align-content:center}
 .cm b{display:block;font-weight:600;font-size:19px;font-variant-numeric:tabular-nums}
 .cm .ok{background:color-mix(in srgb,var(--pass) 17%,transparent)}.cm .no{background:color-mix(in srgb,var(--fail) 17%,transparent)}
 .quiz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
