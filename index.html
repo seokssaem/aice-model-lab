@@ -109,6 +109,81 @@ tr:last-child td{border-bottom:0}
 footer{padding-block:36px;color:var(--muted);font-size:13.5px}
 @media (max-width:860px){.grid,.quiz{grid-template-columns:minmax(0,1fr)}.cast{grid-template-columns:repeat(3,minmax(0,1fr))}.cast span:nth-child(4){border-left:0}.cast span:nth-child(n+4){border-top:1px solid var(--line)}}
 @media (max-width:520px){.two.st{grid-template-columns:minmax(0,1fr)}.head>svg{width:36px;height:36px}.lab{padding:12px}.cast span{padding:10px}.cast svg{width:30px;height:30px}.cast small{font-size:12px}}
+
+.attrs{border:1px solid var(--line);border-radius:8px;padding:13px 14px;display:grid;gap:10px;background:var(--paper)}
+.attrs h4,.why h4{font-size:14.5px;margin:0;font-weight:700}
+.attrs dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;font-size:14px;line-height:1.6}
+.attrs dt code{font:600 12.5px/1.7 var(--mono);color:var(--blue);white-space:nowrap}
+.attrs dd{margin:0}
+.attrs pre{font-size:12px}
+.why{background:var(--soft);border-radius:8px;padding:14px 16px;display:grid;gap:8px;font-size:14.5px}
+.why ul{margin:0;padding-left:18px;display:grid;gap:7px}
+.why code,.attrs dd code,.say code,.pit code{font:400 12.5px var(--mono)}
+.proba{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:12px}
+.proba-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:13px;color:var(--muted)}
+.proba-h code,.proba-o code{font:600 12.5px var(--mono);color:var(--ink)}
+.pbar{display:flex;height:30px;border-radius:5px;overflow:hidden;font-size:12.5px;font-weight:600}
+.pbar span{display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden;min-width:0;transition:flex-basis .15s}
+.pbar .p0{background:color-mix(in srgb,var(--fail) 24%,var(--paper))}
+.pbar .p1{background:color-mix(in srgb,var(--pass) 28%,var(--paper));justify-content:flex-end}
+.proba-o{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px}
+.sub{display:flex;align-items:baseline;gap:10px;margin:34px 0 14px;flex-wrap:wrap}
+.sub h3{font-size:21px}
+.sub p{color:var(--muted);font-size:15px}
+.flow{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:16px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:16px}
+.fq{font-weight:700;padding:14px 12px;border-radius:6px;background:var(--ink);color:var(--paper);text-align:center;line-height:1.45}
+.frows{display:grid;gap:9px}
+.frow{display:grid;grid-template-columns:46px minmax(0,1.15fr) 18px minmax(0,1.3fr);align-items:center;gap:8px}
+.fk{font-size:12.5px;font-weight:700;color:var(--blue);text-align:right}
+.fn{border:1px solid var(--line);border-radius:6px;padding:7px 10px;font-size:14px;line-height:1.45}
+.fn code{font:600 12px var(--mono)}
+.fa{color:var(--muted);text-align:center}
+.fc{display:flex;flex-wrap:wrap;gap:5px}
+.fc span{background:var(--soft);border-radius:4px;padding:2px 9px;font-size:13px;font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex-wrap:wrap}
+.seg button{background:transparent;color:var(--ink);border:0;border-radius:0;border-left:1px solid var(--line);font-weight:600}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.stats div.on{background:var(--soft)}
+.stats div.on small{color:var(--blue);font-weight:700}
+.say{font-size:14.5px;background:var(--soft);border-radius:6px;padding:10px 13px;min-height:5.2em}
+.say b{display:block;font-weight:700}
+.say .warn{display:block;margin-top:4px;color:var(--fail);font-weight:600}
+table.mt{min-width:0;font-size:13.5px}
+table.mt td,table.mt th{padding:7px 10px}
+.cmx{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:6px;font-size:13px}
+.cmx .h{font-weight:700;color:var(--muted);text-align:center;align-self:end}
+.cmx .v{font-weight:700;color:var(--muted);text-align:right;align-self:center;line-height:1.4;font-size:12.5px}
+code,pre,.formula{font-variant-ligatures:none}
+.cell{border-radius:7px;padding:10px;display:grid;gap:2px;text-align:center;border:2px solid transparent;transition:background .2s,border-color .2s}
+.cell small{font:700 12px var(--mono);color:var(--muted)}
+.cell b{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.2}
+.cell span{font-size:12.5px;color:var(--muted);line-height:1.4}
+.cell.ok{background:color-mix(in srgb,var(--pass) 10%,var(--paper))}
+.cell.no{background:color-mix(in srgb,var(--fail) 10%,var(--paper))}
+.cell.den{border-color:var(--blue)}
+.cell.num{background:color-mix(in srgb,var(--blue) 24%,var(--paper));border-color:var(--blue)}
+.mbars{display:grid;gap:6px}
+.mbars button{display:grid;grid-template-columns:64px minmax(0,1fr) 46px;align-items:center;gap:10px;background:var(--paper);color:var(--ink);border:1px solid var(--line);text-align:left;font-weight:600;padding:8px 10px}
+.mbars button[aria-pressed="true"]{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.mbars i{display:block;height:10px;border-radius:3px;background:var(--soft);overflow:hidden}
+.mbars i em{display:block;height:100%;background:var(--blue);transition:width .3s}
+.mbars output{text-align:right;font-variant-numeric:tabular-nums}
+.formula{font:500 13.5px/1.7 var(--mono);background:var(--code-bg);color:var(--code-fg);border-radius:6px;padding:10px 13px;overflow-x:auto}
+.pit{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px}
+.pit li{border:1px solid var(--line);border-radius:6px;padding:9px 12px;background:var(--paper)}
+.pit b{display:block}
+.fi{display:grid;gap:9px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.fi-row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.fi-bar{display:flex;height:24px;border-radius:4px;overflow:hidden;font:600 12px var(--mono)}
+.fi-bar i{background:var(--blue);color:var(--paper);font-style:normal;display:flex;align-items:center;padding-left:8px}
+.fi-bar b{background:var(--leaf);color:var(--paper);display:flex;align-items:center;justify-content:center;font-weight:600}
+.fi-legend{display:flex;gap:16px;font-size:13px;color:var(--muted)}
+.fi-legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--blue)}
+.fi-legend span+span::before{background:var(--leaf)}
+.dot{color:var(--blue);font-weight:700}
+@media (max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.frow{grid-template-columns:40px minmax(0,1fr)}.fa{display:none}.fc{grid-column:2}.attrs dl{grid-template-columns:minmax(0,1fr);gap:2px}.attrs dd{margin-bottom:6px}.fi-row{grid-template-columns:minmax(0,1fr);gap:3px}.cell b{font-size:23px}}
 </style>
 <style>html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
@@ -152,6 +227,18 @@ model = LinearRegression()
 model.fit(X_train, y_train)
 pred = model.predict(X_valid)
 print(model.coef_, model.intercept_)</pre>
+      <div class="attrs"><h4>fit() 후 확인하는 속성</h4>
+<pre>print(model.coef_)        # [6.389]
+print(model.intercept_)   # 37.246
+model.score(X_valid, y_valid)   # R² 값
+pd.Series(model.coef_, index=X.columns)</pre>
+        <dl>
+          <dt><code>coef_</code></dt><dd>변수별 기울기(가중치)입니다. 6.389는 “광고비가 1백만 원 늘면 매출이 약 6.39백만 원 는다”는 뜻입니다. 변수 개수만큼 값이 나오고, 순서는 X의 컬럼 순서와 같습니다.</dd>
+          <dt><code>intercept_</code></dt><dd>모든 입력이 0일 때의 예측값(절편)입니다. 광고를 하지 않아도 기대되는 기본 매출로 읽습니다.</dd>
+          <dt><code>feature_names_in_</code></dt><dd>DataFrame으로 학습했을 때 사용한 컬럼 이름입니다. coef_와 짝지어 볼 때 씁니다.</dd>
+          <dt><code>score()</code></dt><dd>회귀 모델의 score()는 <b>R²</b>를 돌려줍니다.</dd>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -162,6 +249,11 @@ print(model.coef_, model.intercept_)</pre>
     <div class="lab">
       <h3>방문 횟수로 구매 확률 예측하기</h3>
       <canvas id="logC" role="img" aria-label="월 방문 횟수에 따른 구매 확률 S자 곡선과 임계값"></canvas>
+      <div class="proba" aria-live="polite">
+        <div class="proba-h"><code>model.predict_proba(X)</code><span>열 순서 = <code>classes_</code> [0, 1]</span></div>
+        <div class="pbar"><span id="pb0" class="p0"></span><span id="pb1" class="p1"></span></div>
+        <div class="proba-o"><span><code>predict()</code> 항상 0.5 기준 → <b id="pb-p"></b></span><span><code>(proba[:, 1] &gt;= <b id="pb-t"></b>)</code> → <b id="pb-c"></b></span></div>
+      </div>
       <div class="controls">
         <label class="ctl" for="log-h"><span>월 방문 횟수 <b id="log-h-v"></b></span><input id="log-h" type="range" min="0" max="10" step="0.1" value="4.2"></label>
         <label class="ctl" for="log-t"><span>분류 임계값 <b id="log-t-v"></b></span><input id="log-t" type="range" min="0.1" max="0.9" step="0.05" value="0.5"></label>
@@ -181,6 +273,36 @@ model.fit(X_train, y_train)
 pred = model.predict(X_valid)
 proba = model.predict_proba(X_valid)</pre>
       <div class="params"><code>C (작을수록 규제 강함)</code><code>max_iter</code><code>penalty</code></div>
+      <div class="why">
+        <h4>왜 로지스틱회귀에서 predict_proba()를 강조할까?</h4>
+        <p>predict_proba()는 로지스틱회귀만의 기능이 아닙니다. 이름이 Classifier로 끝나는 분류 모델은 모두 갖고 있고, LinearRegression 같은 회귀 모델에는 없습니다. 숫자를 예측하는 모델에는 ‘확률’이라는 개념이 없기 때문입니다.</p>
+        <ul>
+          <li><b>로지스틱회귀는 확률 계산이 본업입니다.</b> 시그모이드로 확률을 먼저 구하고, predict()는 그 확률을 0.5에서 자른 결과일 뿐입니다. 그래서 확률 출력의 대표 예시로 쓰입니다.</li>
+          <li><b>다른 분류 모델은 확률을 다르게 만듭니다.</b> 의사결정나무는 도착한 끝 노드의 클래스 비율, 랜덤포레스트는 나무들의 확률 평균, 부스팅은 누적 점수를 확률로 바꾼 값입니다.</li>
+          <li><b>결과는 (샘플 수, 클래스 수) 크기의 2차원 배열입니다.</b> 열 순서는 <code>classes_</code>를 따르므로 이진분류의 양성(1) 확률은 <code>[:, 1]</code>입니다.</li>
+          <li><b>predict()는 임계값을 바꿀 수 없습니다.</b> 0.3처럼 다른 기준을 쓰려면 <code>(proba[:, 1] &gt;= 0.3).astype(int)</code>로 직접 자릅니다.</li>
+          <li><b>확률이 꼭 필요한 곳:</b> 임계값 조정, ROC-AUC 계산, 구매 가능성 높은 순으로 고객 정렬.</li>
+        </ul>
+      </div>
+      <div class="attrs"><h4>fit() 후 확인하는 속성</h4>
+<pre>model.coef_          # [[0.867 0.456]]  (1, 변수 수)
+model.intercept_     # [-7.539]
+model.classes_       # [0 1]
+np.exp(model.coef_)  # [[2.38  1.577]]  오즈비
+model.predict_proba(X_valid[:2])
+# [[0.363 0.637]
+#  [0.951 0.049]]
+model.predict(X_valid[:2])            # [1 0]
+model.decision_function(X_valid[:1])  # [0.562]</pre>
+        <dl>
+          <dt><code>coef_</code></dt><dd>변수별 가중치입니다. 선형회귀와 달리 <b>2차원</b>(클래스 행 × 변수 열)이고, 이진분류는 1행입니다. 값은 로그 오즈의 증가량이라 그대로 읽기 어렵습니다.</dd>
+          <dt><code>np.exp(coef_)</code></dt><dd>오즈비입니다. 2.38은 “방문이 1회 늘면 구매 오즈가 2.38배”라는 뜻입니다.</dd>
+          <dt><code>intercept_</code></dt><dd>절편입니다. 모든 입력이 0일 때의 로그 오즈입니다.</dd>
+          <dt><code>classes_</code></dt><dd>클래스 라벨 목록이자 predict_proba 열의 순서입니다.</dd>
+          <dt><code>decision_function()</code></dt><dd>시그모이드에 넣기 전의 점수 z입니다. 0.562를 시그모이드에 넣으면 확률 0.637이 됩니다.</dd>
+          <dt><code>n_iter_</code></dt><dd>수렴까지 반복한 횟수입니다. max_iter에 닿으면 ConvergenceWarning이 나오므로 max_iter를 늘립니다.</dd>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -210,6 +332,24 @@ model = DecisionTreeClassifier(
 model.fit(X_train, y_train)
 model.feature_importances_</pre>
       <div class="params"><code>max_depth</code><code>min_samples_split</code><code>min_samples_leaf</code><code>criterion</code></div>
+      <div class="attrs"><h4>fit() 후 확인하는 속성</h4>
+<pre>model.feature_importances_   # [0.843 0.157]
+model.get_depth()            # 3
+model.get_n_leaves()         # 8
+model.predict_proba(X_valid[:1])   # [[0.014 0.986]]
+
+from sklearn.tree import export_text, plot_tree
+print(export_text(model, feature_names=list(X.columns)))
+# |--- visits &lt;= 4.35
+# |   |--- stay &lt;= 4.20 ...</pre>
+        <dl>
+          <dt><code>feature_importances_</code></dt><dd>각 변수가 불순도를 줄이는 데 기여한 비율로, 합이 1입니다. 나무 모델에는 <code>coef_</code>가 없고 이 속성으로 변수 영향력을 봅니다.</dd>
+          <dt><code>get_depth()</code></dt><dd>실제로 자란 깊이입니다. max_depth는 상한일 뿐이라 더 얕을 수 있습니다.</dd>
+          <dt><code>get_n_leaves()</code></dt><dd>끝 노드 개수입니다. 많을수록 복잡하고 과적합 위험이 큽니다.</dd>
+          <dt><code>predict_proba()</code></dt><dd>도착한 끝 노드의 클래스 비율입니다. 0.986은 그 칸의 학습 데이터 98.6%가 구매였다는 뜻입니다.</dd>
+          <dt><code>export_text / plot_tree</code></dt><dd>학습된 분기 규칙을 글이나 그림으로 출력합니다.</dd>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -247,6 +387,20 @@ model = RandomForestClassifier(
     random_state=42)
 model.fit(X_train, y_train)</pre>
       <div class="params"><code>n_estimators</code><code>max_depth</code><code>max_features</code><code>n_jobs=-1</code></div>
+      <div class="attrs"><h4>fit() 후 확인하는 속성</h4>
+<pre>model.feature_importances_   # [0.818 0.182]
+len(model.estimators_)       # 100
+model.estimators_[0]         # 첫 번째 DecisionTreeClassifier
+
+# RandomForestClassifier(..., oob_score=True)로 만든 경우
+model.oob_score_             # 0.92</pre>
+        <dl>
+          <dt><code>estimators_</code></dt><dd>학습된 개별 나무의 리스트입니다. 길이가 n_estimators와 같습니다.</dd>
+          <dt><code>feature_importances_</code></dt><dd>모든 나무의 변수 중요도 평균입니다. 단일 나무보다 안정적입니다.</dd>
+          <dt><code>oob_score_</code></dt><dd>부트스트랩에서 뽑히지 않은 데이터로 매긴 정확도입니다. <code>oob_score=True</code>일 때만 생기며, 검증 세트 없이 성능을 가늠할 수 있습니다.</dd>
+          <dt><code>predict_proba()</code></dt><dd>나무들이 낸 확률의 평균입니다.</dd>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -273,6 +427,19 @@ model = GradientBoostingClassifier(
     max_depth=3, random_state=42)
 model.fit(X_train, y_train)</pre>
       <div class="params"><code>n_estimators</code><code>learning_rate</code><code>max_depth</code><code>subsample</code></div>
+      <div class="attrs"><h4>fit() 후 확인하는 속성</h4>
+<pre>model.feature_importances_   # [0.79 0.21]
+model.estimators_.shape      # (100, 1)
+model.train_score_[:3]       # [1.23  1.105 1.001]
+model.train_score_[-1]       # 0.098
+model.n_estimators_          # 100</pre>
+        <dl>
+          <dt><code>estimators_</code></dt><dd>(단계 수, 클래스 열) 모양의 배열입니다. 분류 모델이어도 각 원소는 잔차를 맞추는 <b>회귀나무</b>입니다.</dd>
+          <dt><code>train_score_</code></dt><dd>단계별 학습 손실입니다. 1.23에서 0.098로 줄어드는 모습이 “오차를 순차적으로 줄인다”는 증거입니다.</dd>
+          <dt><code>n_estimators_</code></dt><dd>실제로 사용한 단계 수입니다. <code>n_iter_no_change</code>로 조기 종료하면 n_estimators보다 작아집니다.</dd>
+          <dt><code>feature_importances_</code></dt><dd>변수 중요도입니다. 합이 1입니다.</dd>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -304,7 +471,168 @@ model = XGBClassifier(
     max_depth=3, random_state=42)
 model.fit(X_train, y_train)</pre>
       <div class="params"><code>subsample</code><code>colsample_bytree</code><code>reg_alpha</code><code>reg_lambda</code></div>
+      <div class="attrs"><h4>fit() 후 확인하는 속성</h4>
+<pre>model = XGBClassifier(n_estimators=100, learning_rate=0.1,
+    max_depth=3, early_stopping_rounds=10,
+    eval_metric='logloss', random_state=42)
+model.fit(X_train, y_train,
+          eval_set=[(X_valid, y_valid)], verbose=False)
+
+model.feature_importances_   # [0.778 0.222]
+model.best_iteration         # 24
+model.best_score             # 0.288
+model.evals_result()         # {'validation_0': {'logloss': [...]}}</pre>
+        <dl>
+          <dt><code>best_iteration</code></dt><dd>검증 점수가 가장 좋았던 라운드(0부터 셈)입니다. 조기 종료를 설정했을 때만 의미가 있습니다.</dd>
+          <dt><code>best_score</code></dt><dd>그 라운드의 검증 점수입니다. 여기서는 logloss라 작을수록 좋습니다.</dd>
+          <dt><code>evals_result()</code></dt><dd>라운드별 검증 점수 기록입니다. 학습 곡선을 그릴 때 씁니다.</dd>
+          <dt><code>feature_importances_</code></dt><dd>변수 중요도입니다. <code>from xgboost import plot_importance</code>로 그림을 그릴 수도 있습니다.</dd>
+        </dl>
+      </div>
     </div>
+  </div>
+</section>
+
+<section id="attrs">
+  <div class="head"><div><h2>학습 후 속성 한눈에 보기</h2><p>fit()을 마친 모델에는 이름 끝에 밑줄(_)이 붙은 속성이 생깁니다. fit() 전에 접근하면 NotFittedError가 납니다.</p></div></div>
+  <div class="tw"><table>
+    <thead><tr><th>모델</th><th>coef_ · intercept_</th><th>feature_importances_</th><th>classes_</th><th>predict_proba()</th><th>score() 반환값</th><th>대표 추가 속성</th></tr></thead>
+    <tbody>
+      <tr><td>LinearRegression</td><td class="dot">●</td><td>–</td><td>–</td><td>–</td><td>R²</td><td><code>feature_names_in_</code></td></tr>
+      <tr><td>LogisticRegression</td><td class="dot">●</td><td>–</td><td class="dot">●</td><td class="dot">●</td><td>정확도</td><td><code>n_iter_</code>, <code>decision_function()</code></td></tr>
+      <tr><td>DecisionTreeClassifier</td><td>–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td><td>정확도</td><td><code>get_depth()</code>, <code>get_n_leaves()</code></td></tr>
+      <tr><td>RandomForestClassifier</td><td>–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td><td>정확도</td><td><code>estimators_</code>, <code>oob_score_</code></td></tr>
+      <tr><td>GradientBoostingClassifier</td><td>–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td><td>정확도</td><td><code>estimators_</code>, <code>train_score_</code></td></tr>
+      <tr><td>XGBClassifier</td><td>–</td><td class="dot">●</td><td class="dot">●</td><td class="dot">●</td><td>정확도</td><td><code>best_iteration</code>, <code>evals_result()</code></td></tr>
+    </tbody>
+  </table></div>
+  <p class="hint" style="margin-top:10px">Regressor 버전(DecisionTreeRegressor 등)은 classes_와 predict_proba()가 없고, score()가 R²를 돌려줍니다.</p>
+  <div class="sub"><h3>같은 데이터, 모델별 변수 중요도</h3><p>구매 예측 예시 데이터로 실제 학습한 feature_importances_ 값입니다.</p></div>
+  <div class="fi">
+    <div class="fi-legend"><span>방문 횟수 (visits)</span><span>체류시간 (stay)</span></div>
+    <div class="fi-row"><span>의사결정나무</span><div class="fi-bar"><i style="width:84.3%">0.843</i><b style="width:15.7%">0.157</b></div></div>
+    <div class="fi-row"><span>랜덤포레스트</span><div class="fi-bar"><i style="width:81.8%">0.818</i><b style="width:18.2%">0.182</b></div></div>
+    <div class="fi-row"><span>그라디언트부스팅</span><div class="fi-bar"><i style="width:79%">0.790</i><b style="width:21%">0.210</b></div></div>
+    <div class="fi-row"><span>XGBoost</span><div class="fi-bar"><i style="width:77.8%">0.778</i><b style="width:22.2%">0.222</b></div></div>
+    <p class="hint">네 모델 모두 방문 횟수를 가장 중요하게 봤지만 비율은 조금씩 다릅니다. 중요도는 모델이 계산한 상대값이라 모델끼리 수치를 그대로 비교하지는 않습니다.</p>
+  </div>
+</section>
+
+<section id="metrics">
+  <div class="head"><div><h2>평가지표 집중 코너</h2><p>평가지표는 모델이 아니라 <b>예측하려는 값의 종류</b>가 정합니다. 같은 랜덤포레스트라도 회귀면 RMSE, 분류면 F1을 봅니다.</p></div></div>
+  <div class="flow">
+    <div class="fq">타겟 y는<br>어떤 값인가?</div>
+    <div class="frows">
+      <div class="frow"><span class="fk">숫자</span><div class="fn">회귀 · <code>predict()</code> 예측값</div><span class="fa">→</span><div class="fc"><span>MAE</span><span>MSE</span><span>RMSE</span><span>R²</span></div></div>
+      <div class="frow"><span class="fk">범주</span><div class="fn">분류 · <code>predict()</code> 0/1 결과</div><span class="fa">→</span><div class="fc"><span>혼동행렬</span><span>정확도</span><span>정밀도</span><span>재현율</span><span>F1</span></div></div>
+      <div class="frow"><span class="fk">확률</span><div class="fn">분류 · <code>predict_proba()[:, 1]</code></div><span class="fa">→</span><div class="fc"><span>ROC-AUC</span></div></div>
+    </div>
+  </div>
+
+  <div class="sub"><h3>회귀 지표: 오차를 어떻게 모으느냐의 차이</h3><p>네 지표 모두 실제값과 예측값의 차이(오차)에서 출발합니다.</p></div>
+  <div class="grid">
+    <div class="lab">
+      <div class="controls"><div class="seg" id="m-seg" role="group" aria-label="회귀 지표 선택"><button data-g="mae" aria-pressed="true">MAE</button><button data-g="mse" aria-pressed="false">MSE</button><button data-g="rmse" aria-pressed="false">RMSE</button><button data-g="r2" aria-pressed="false">R²</button></div><button id="m-out" class="ghost" aria-pressed="false">이상치 추가</button></div>
+      <canvas id="mReg" role="img" aria-label="선택한 회귀 지표를 막대, 정사각형, 평균선으로 표현한 그래프"></canvas>
+      <div class="stats" id="m-stats"><div data-g="mae" class="on"><small>MAE</small><b id="m-mae"></b></div><div data-g="mse"><small>MSE</small><b id="m-mse"></b></div><div data-g="rmse"><small>RMSE</small><b id="m-rmse"></b></div><div data-g="r2"><small>R²</small><b id="m-r2"></b></div></div>
+      <p class="say" id="m-say" aria-live="polite"></p>
+    </div>
+    <div class="side">
+      <div class="tw"><table class="mt">
+        <thead><tr><th>지표</th><th>계산</th><th>좋은 방향</th><th>단위</th></tr></thead>
+        <tbody>
+          <tr><td>MAE</td><td>|오차|의 평균</td><td>작을수록</td><td>원래 단위</td></tr>
+          <tr><td>MSE</td><td>오차²의 평균</td><td>작을수록</td><td>단위²</td></tr>
+          <tr><td>RMSE</td><td>√MSE</td><td>작을수록</td><td>원래 단위</td></tr>
+          <tr><td>R²</td><td>1 − 모델 오차² 합 / 평균 오차² 합</td><td>1에 가까울수록</td><td>없음</td></tr>
+        </tbody>
+      </table></div>
+      <div class="bubble"><strong>이상치 추가를 눌러 보세요</strong>오차를 제곱하는 MSE와 RMSE는 큰 오차 하나에 크게 흔들립니다. 이상치가 많은 데이터는 MAE를 함께 봅니다.</div>
+<pre>from sklearn.metrics import (mean_absolute_error,
+    mean_squared_error, r2_score)
+import numpy as np
+
+pred = model.predict(X_valid)
+mae  = mean_absolute_error(y_valid, pred)
+mse  = mean_squared_error(y_valid, pred)
+rmse = np.sqrt(mse)
+r2   = r2_score(y_valid, pred)</pre>
+    </div>
+  </div>
+
+  <div class="sub"><h3>분류 지표: 혼동행렬의 어느 칸을 쓰느냐의 차이</h3><p>지표를 누르면 계산에 쓰이는 칸이 표시됩니다.</p></div>
+  <div class="grid">
+    <div class="lab">
+      <div class="controls"><div class="seg" id="c-sc" role="group" aria-label="예시 데이터 선택"><button data-s="bal" aria-pressed="true">일반 데이터</button><button data-s="imb" aria-pressed="false">불균형 데이터 함정</button></div></div>
+      <p class="hint" id="c-sc-label"></p>
+      <div class="cmx">
+        <span></span><span class="h">예측 구매 (1)</span><span class="h">예측 미구매 (0)</span>
+        <span class="v">실제<br>구매 (1)</span>
+        <div class="cell ok" data-c="tp"><small>TP</small><b id="c-tp"></b><span>구매 고객을 구매로 맞힘</span></div>
+        <div class="cell no" data-c="fn"><small>FN</small><b id="c-fn"></b><span>구매 고객을 놓침</span></div>
+        <span class="v">실제<br>미구매 (0)</span>
+        <div class="cell no" data-c="fp"><small>FP</small><b id="c-fp"></b><span>미구매 고객을 구매로 오판</span></div>
+        <div class="cell ok" data-c="tn"><small>TN</small><b id="c-tn"></b><span>미구매 고객을 맞힘</span></div>
+      </div>
+      <p class="hint">진한 칸은 분자, 파란 테두리 칸은 분모입니다. sklearn의 <code>confusion_matrix()</code>는 라벨 0이 먼저 와서 <code>[[TN, FP], [FN, TP]]</code> 순서로 출력합니다.</p>
+    </div>
+    <div class="side">
+      <div class="mbars" id="c-bars" role="group" aria-label="분류 지표 선택"></div>
+      <div class="formula" id="c-formula" aria-live="polite"></div>
+      <p class="say" id="c-say"></p>
+    </div>
+  </div>
+
+  <div class="sub"><h3>ROC-AUC: predict_proba()가 필요한 지표</h3><p>임계값을 0부터 1까지 모두 바꿔 보며 성능을 한 숫자로 요약합니다.</p></div>
+  <div class="grid">
+    <div class="lab">
+      <canvas id="mRoc" role="img" aria-label="로지스틱회귀 구매 예측의 ROC 곡선과 현재 임계값 위치"></canvas>
+      <div class="controls"><label class="ctl" for="roc-t"><span>임계값 <b id="roc-t-v"></b></span><input id="roc-t" type="range" min="0.05" max="0.95" step="0.05" value="0.5"></label></div>
+      <div class="stats"><div><small>TPR (재현율)</small><b id="r-tpr"></b></div><div><small>FPR</small><b id="r-fpr"></b></div><div><small>AUC</small><b id="r-auc"></b></div></div>
+    </div>
+    <div class="side">
+      <ol class="steps"><li><span>임계값마다 TPR(실제 구매 중 맞힌 비율)과 FPR(실제 미구매 중 잘못 구매로 본 비율)을 구합니다.</span></li><li><span>모든 임계값의 점을 이으면 ROC 곡선이 됩니다.</span></li><li><span>곡선 아래 넓이가 AUC입니다. 1이면 완벽, 0.5면 무작위 수준입니다.</span></li></ol>
+      <div class="bubble"><strong>직접 확인</strong>임계값을 움직이면 점은 곡선 위를 따라 움직이지만 AUC는 그대로입니다. 모든 임계값을 한꺼번에 평가한 값이기 때문입니다.</div>
+<pre>from sklearn.metrics import roc_auc_score
+
+proba = model.predict_proba(X_valid)[:, 1]
+roc_auc_score(y_valid, proba)
+# predict() 결과(0/1)를 넣으면
+# 임계값 하나만 반영된 다른 값이 나옵니다</pre>
+    </div>
+  </div>
+
+  <div class="sub"><h3>모델별로 쓰는 평가지표</h3><p>Classifier로 끝나면 분류 지표, Regressor로 끝나면 회귀 지표입니다.</p></div>
+  <div class="tw"><table>
+    <thead><tr><th>모델</th><th>회귀로 쓸 때</th><th>분류로 쓸 때</th><th>score() 기본값</th><th>ROC-AUC 가능</th></tr></thead>
+    <tbody>
+      <tr><td>선형회귀</td><td>MAE · MSE · RMSE · R²</td><td>–</td><td>R²</td><td>–</td></tr>
+      <tr><td>로지스틱회귀</td><td>–</td><td>정확도 · 정밀도 · 재현율 · F1</td><td>정확도</td><td class="dot">●</td></tr>
+      <tr><td>의사결정나무</td><td>MAE · MSE · RMSE · R²</td><td>정확도 · 정밀도 · 재현율 · F1</td><td>R² / 정확도</td><td>분류만 ●</td></tr>
+      <tr><td>랜덤포레스트</td><td>MAE · MSE · RMSE · R²</td><td>정확도 · 정밀도 · 재현율 · F1</td><td>R² / 정확도</td><td>분류만 ●</td></tr>
+      <tr><td>그라디언트부스팅</td><td>MAE · MSE · RMSE · R²</td><td>정확도 · 정밀도 · 재현율 · F1</td><td>R² / 정확도</td><td>분류만 ●</td></tr>
+      <tr><td>XGBoost</td><td>MAE · MSE · RMSE · R²</td><td>정확도 · 정밀도 · 재현율 · F1</td><td>R² / 정확도</td><td>분류만 ●</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid" style="margin-top:18px">
+<pre>from sklearn.metrics import (accuracy_score, precision_score,
+    recall_score, f1_score, confusion_matrix,
+    classification_report, roc_auc_score)
+
+pred = model.predict(X_valid)
+accuracy_score(y_valid, pred)
+precision_score(y_valid, pred)
+recall_score(y_valid, pred)
+f1_score(y_valid, pred)
+confusion_matrix(y_valid, pred)    # [[TN, FP], [FN, TP]]
+print(classification_report(y_valid, pred))
+roc_auc_score(y_valid, model.predict_proba(X_valid)[:, 1])</pre>
+    <ul class="pit">
+      <li><b>정답을 먼저 넣습니다</b><code>f1_score(y_valid, pred)</code>처럼 실제값, 예측값 순서입니다. 순서를 바꾸면 정밀도와 재현율이 뒤바뀝니다.</li>
+      <li><b>AUC에는 확률을 넣습니다</b><code>predict()</code>가 아니라 <code>predict_proba()[:, 1]</code>입니다.</li>
+      <li><b>RMSE는 제곱근을 직접 씌웁니다</b><code>np.sqrt(mean_squared_error(...))</code>가 버전에 상관없이 안전합니다.</li>
+      <li><b>다중분류는 average를 지정합니다</b>클래스가 3개 이상이면 <code>average='macro'</code> 또는 <code>'weighted'</code>를 넣어야 오류가 나지 않습니다.</li>
+    </ul>
   </div>
 </section>
 
@@ -324,7 +652,7 @@ model.fit(X_train, y_train)</pre>
 </section>
 
 <section id="quiz">
-  <div class="head"><div><h2>확인 문제</h2><p>정답 <b id="q-score">0</b> / 6</p></div></div>
+  <div class="head"><div><h2>확인 문제</h2><p>정답 <b id="q-score">0</b> / 9</p></div></div>
   <div class="quiz" id="quizBox"></div>
 </section>
 </main>
@@ -351,7 +679,7 @@ const NAMES={lin:'선형회귀',log:'로지스틱회귀',tree:'의사결정나�
 const sv=k=>`<svg viewBox="0 0 48 48" aria-hidden="true">${M[k]}</svg>`;
 $('#cast').innerHTML=Object.keys(M).map(k=>`<span>${sv(k)}<small>${NAMES[k]}</small></span>`).join('');
 document.querySelectorAll('[data-m]').forEach(e=>e.outerHTML=sv(e.dataset.m));
-$('#nav').innerHTML=Object.keys(M).map(k=>`<a href="#${k}" data-k="${k}">${sv(k)}${NAMES[k]}</a>`).join('')+'<a href="#cmp" data-k="cmp">비교표</a><a href="#quiz" data-k="quiz">퀴즈</a>';
+$('#nav').innerHTML=Object.keys(M).map(k=>`<a href="#${k}" data-k="${k}">${sv(k)}${NAMES[k]}</a>`).join('')+'<a href="#attrs" data-k="attrs">학습 속성</a><a href="#metrics" data-k="metrics">평가지표</a><a href="#cmp" data-k="cmp">비교표</a><a href="#quiz" data-k="quiz">퀴즈</a>';
 $('#nav').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();$('#'+a.dataset.k).scrollIntoView({behavior:RM?'auto':'smooth'})});
 
 /* ---------- 캔버스 공통 ---------- */
@@ -420,7 +748,7 @@ const logS=stage('#logC',(c,W,H)=>{
  c.setLineDash([6,5]);c.strokeStyle=T.ink;c.lineWidth=1.6;c.beginPath();c.moveTo(P.b.l,P.sy(G.t));c.lineTo(P.b.r,P.sy(G.t));c.stroke();c.setLineDash([]);
  txt(c,`임계값 ${G.t.toFixed(2)}`,P.b.r-4,P.sy(G.t)-9,{align:'right',color:T.ink});
  c.strokeStyle=T.blue;c.lineWidth=4;c.beginPath();for(let i=0;i<=100;i++){const x=i/10;i?c.lineTo(P.sx(x),P.sy(sig(x))):c.moveTo(P.sx(x),P.sy(sig(x)))}c.stroke();
- const q=sig(G.h),ok=q>=G.t,x=P.sx(G.h),y=P.sy(q);
+ const q=sig(G.h),ok=q>=G.t,x=P.sx(G.h),y=P.sy(q);upProba(q);
  c.strokeStyle=alpha(T.ink.startsWith('#')?T.ink:'#000000',.45);c.lineWidth=1.5;c.beginPath();c.moveTo(x,P.b.b);c.lineTo(x,y);c.stroke();
  buddy(c,x,y,14,ok?T.pass:T.fail);
  const lx=clamp(x,72,W-66),ly=y>P.b.t+58?y-34:y+36;pill(c,lx,ly,118,27,ok?T.pass:T.fail,`${(q*100).toFixed(0)}% → ${ok?'구매':'미구매'}`,T.paper)},{ratio:.56});
@@ -553,9 +881,83 @@ const QZ=[
  ['앞 모델의 오차를 다음 모델이 이어서 줄이는 방식은?',['배깅','부스팅','스케일링'],1,'순차적으로 잔차를 보완합니다.'],
  ['학습 정확도 0.99, 검증 정확도 0.70인 의사결정나무에서 먼저 시도할 조치는?',['max_depth 늘리기','max_depth 줄이기','random_state 변경'],1,'과적합이므로 모델 복잡도를 낮춥니다.'],
  ['다음 달 매출액을 예측할 때 알맞은 클래스는?',['RandomForestClassifier','RandomForestRegressor','LogisticRegression'],1,'매출액은 연속된 숫자이므로 회귀 모델을 사용합니다.'],
- ['규제 내장, 결측치 자동 처리, 조기 종료가 특징인 모델은?',['XGBoost','선형회귀','의사결정나무'],0,'그라디언트부스팅을 개선한 라이브러리입니다.']];
+ ['규제 내장, 결측치 자동 처리, 조기 종료가 특징인 모델은?',['XGBoost','선형회귀','의사결정나무'],0,'그라디언트부스팅을 개선한 라이브러리입니다.'],
+ ['roc_auc_score()에 두 번째 인자로 넣어야 하는 값은?',['model.predict(X_valid)','model.predict_proba(X_valid)[:, 1]','model.score(X_valid, y_valid)'],1,'AUC는 모든 임계값을 평가하므로 0/1 예측이 아니라 양성 클래스 확률이 필요합니다.'],
+ ['LinearRegression으로 학습한 뒤 model.score(X, y)가 돌려주는 값은?',['정확도','R²','RMSE'],1,'회귀 모델의 score()는 R², 분류 모델의 score()는 정확도입니다.'],
+ ['구매 고객이 5%인 데이터에서 모두 미구매로 예측해 정확도 95%가 나왔습니다. 재현율은?',['0.95','0.5','0'],2,'실제 구매 고객을 한 명도 찾지 못했으므로 재현율은 0입니다.']];
 let qs=0;$('#quizBox').innerHTML=QZ.map((q,i)=>`<div class="q" data-i="${i}"><h3>${i+1}. ${q[0]}</h3><div class="opts">${q[1].map((o,j)=>`<button data-j="${j}">${o}</button>`).join('')}</div><p hidden></p></div>`).join('');
 $('#quizBox').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const w=b.closest('.q');if(w.dataset.done)return;w.dataset.done=1;const q=QZ[+w.dataset.i],j=+b.dataset.j;w.querySelectorAll('button')[q[2]].classList.add('right');if(j!==q[2])b.classList.add('wrong');else{qs++;$('#q-score').textContent=qs}const p=w.querySelector('p');p.textContent=(j===q[2]?'정답입니다. ':'오답입니다. ')+q[3];p.hidden=false});
+
+/* ---------- predict_proba 위젯 ---------- */
+function upProba(q){const a=$('#pb0'),b=$('#pb1'),lab=v=>v?'1 (구매)':'0 (미구매)';a.style.flexBasis=((1-q)*100)+'%';b.style.flexBasis=(q*100)+'%';a.textContent=`미구매 ${(1-q).toFixed(2)}`;b.textContent=`구매 ${q.toFixed(2)}`;$('#pb-p').textContent=lab(q>=.5);$('#pb-t').textContent=G.t.toFixed(2);$('#pb-c').textContent=lab(q>=G.t)}
+
+/* ---------- 평가지표: 회귀 ---------- */
+const MR={mode:'mae',out:false},OUT={x:8.6,y:42};
+const fLin=x=>L.bm*x+L.bb;
+function regM(pts){const n=pts.length,m=pts.reduce((a,p)=>a+p.y,0)/n;let ae=0,se=0,st=0;pts.forEach(p=>{const e=p.y-fLin(p.x);ae+=Math.abs(e);se+=e*e;st+=(p.y-m)**2});return{mae:ae/n,mse:se/n,rmse:Math.sqrt(se/n),r2:1-se/st,sse:se,sst:st,mean:m}}
+const MBASE=regM(L.d);
+const outNote=R=>MR.out?`<span class="warn">이상치 1개로 MAE는 ${(R.mae/MBASE.mae).toFixed(1)}배, MSE는 ${(R.mse/MBASE.mse).toFixed(1)}배가 됐습니다.</span>`:'';
+const MSAY={
+ mae:R=>`<b>MAE = 빨간 막대 길이의 평균 = ${R.mae.toFixed(2)}</b>오차의 절댓값을 평균합니다. 단위가 원래 값과 같아 “평균적으로 약 ${R.mae.toFixed(1)}백만 원 빗나간다”고 읽습니다.`,
+ mse:R=>`<b>MSE = 빨간 정사각형 넓이의 평균 = ${R.mse.toFixed(1)}</b>오차를 제곱하므로 큰 오차일수록 넓이가 급격히 커집니다. 단위는 (백만 원)²이라 크기를 직관적으로 읽기 어렵습니다.`,
+ rmse:R=>`<b>RMSE = √MSE = ${R.rmse.toFixed(2)}</b>보라색은 평균 넓이와 같은 정사각형이고, 그 한 변이 RMSE입니다. 단위가 다시 백만 원으로 돌아오고, 큰 오차에 MAE보다 무겁게 반응합니다.`,
+ r2:R=>`<b>R² = 1 − ${R.sse.toFixed(0)} / ${R.sst.toFixed(0)} = ${R.r2.toFixed(3)}</b>평균값 하나로만 예측했을 때(회색 점선)의 오차 대비 모델이 줄인 비율입니다. 1이 최고, 0이면 평균 수준, 음수면 평균보다 못합니다.`};
+const mReg=stage('#mReg',(c,W,H)=>{
+ const pts=MR.out?[...L.d,OUT]:L.d,R=regM(pts),mode=MR.mode;
+ const P=plot(c,W,H,[0,10],[20,110],'광고비 (백만 원)','월매출 (백만 원)',[0,2,4,6,8,10],[20,50,80,110]),ppu=(P.b.b-P.b.t)/90;
+ c.save();c.beginPath();c.rect(P.b.l,P.b.t,P.b.r-P.b.l,P.b.b-P.b.t);c.clip();
+ if(mode==='r2'){c.setLineDash([5,4]);c.strokeStyle=T.muted;c.lineWidth=1.5;c.beginPath();c.moveTo(P.b.l,P.sy(R.mean));c.lineTo(P.b.r,P.sy(R.mean));c.stroke();c.setLineDash([]);
+  c.strokeStyle=alpha(T.muted,.45);c.lineWidth=4;c.beginPath();pts.forEach(p=>{c.moveTo(P.sx(p.x)-4,P.sy(p.y));c.lineTo(P.sx(p.x)-4,P.sy(R.mean))});c.stroke()}
+ pts.forEach(p=>{const e=p.y-fLin(p.x),x=P.sx(p.x),y=P.sy(p.y),yh=P.sy(fLin(p.x));
+  if(mode==='mse'||mode==='rmse'){const sd=Math.abs(e)*ppu,top=Math.min(y,yh),left=x+sd>P.b.r?x-sd:x,k=mode==='mse';c.fillStyle=alpha(T.fail,k?.15:.06);c.strokeStyle=alpha(T.fail,k?.75:.3);c.lineWidth=1;c.fillRect(left,top,sd,sd);c.strokeRect(left,top,sd,sd)}
+  const dx=mode==='r2'?4:0;c.strokeStyle=T.fail;c.lineWidth=mode==='mae'?3:2;c.beginPath();c.moveTo(x+dx,y);c.lineTo(x+dx,yh);c.stroke()});
+ c.strokeStyle=T.blue;c.lineWidth=3;c.beginPath();c.moveTo(P.sx(0),P.sy(fLin(0)));c.lineTo(P.sx(10),P.sy(fLin(10)));c.stroke();
+ c.restore();
+ pts.forEach(p=>{const o=p===OUT;c.fillStyle=o?T.sun:T.muted;c.strokeStyle=T.paper;c.lineWidth=1.5;c.beginPath();c.arc(P.sx(p.x),P.sy(p.y),o?6.5:4.5,0,7);c.fill();c.stroke()});
+ if(MR.out)txt(c,'이상치',P.sx(OUT.x)-14,P.sy(OUT.y)+2,{align:'right',color:T.ink,size:12,weight:700});
+ const bx=P.b.l+12,by=P.b.t+8;
+ if(mode==='rmse'){const sd=Math.min(R.rmse*ppu,(P.b.b-P.b.t)*.45);c.fillStyle=alpha(T.grape,.22);c.strokeStyle=T.grape;c.lineWidth=1.5;c.fillRect(bx,by,sd,sd);c.strokeRect(bx,by,sd,sd);txt(c,`한 변 = RMSE ${R.rmse.toFixed(1)}`,bx+sd+8,by+sd/2,{align:'left',color:T.ink,size:12,weight:600})}
+ if(mode==='r2'){const w=Math.min(150,(P.b.r-P.b.l)*.36),lx=bx+78;c.fillStyle=alpha(T.muted,.4);c.fillRect(lx,by,w,10);c.fillStyle=T.blue;c.fillRect(lx,by+17,w*Math.min(1,R.sse/R.sst),10);txt(c,'평균선 오차²',lx-6,by+5,{align:'right',size:11});txt(c,'모델 오차²',lx-6,by+22,{align:'right',size:11})}
+ [['mae',R.mae.toFixed(2)],['mse',R.mse.toFixed(1)],['rmse',R.rmse.toFixed(2)],['r2',R.r2.toFixed(3)]].forEach(([k,v])=>$('#m-'+k).textContent=v);
+ $('#m-say').innerHTML=MSAY[mode](R)+outNote(R)},{ratio:.56});
+function setMode(m){MR.mode=m;document.querySelectorAll('#m-seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===m));document.querySelectorAll('#m-stats div').forEach(d=>d.classList.toggle('on',d.dataset.g===m));mReg.dirty=true}
+$('#m-seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.g)});
+$('#m-out').onclick=e=>{MR.out=!MR.out;e.currentTarget.setAttribute('aria-pressed',MR.out);e.currentTarget.textContent=MR.out?'이상치 빼기':'이상치 추가';mReg.dirty=true};
+
+/* ---------- 평가지표: 분류 ---------- */
+const SC={bal:{tp:40,fn:10,fp:15,tn:35,label:'고객 100명 중 50명이 구매한 데이터의 예측 결과입니다.'},imb:{tp:0,fn:5,fp:0,tn:95,label:'고객 100명 중 5명만 구매했는데, 모델이 전원을 미구매로 예측했습니다.'}};
+const MET={
+ acc:{n:'정확도',num:['tp','tn'],den:['tp','tn','fp','fn'],v:s=>[s.tp+s.tn,s.tp+s.tn+s.fp+s.fn],e:s=>`정확도 = (TP + TN) / 전체\n       = (${s.tp} + ${s.tn}) / ${s.tp+s.tn+s.fp+s.fn}`,say:'전체 중 맞힌 비율입니다. 직관적이지만 한쪽 클래스가 대부분이면 아무것도 찾지 못해도 높게 나옵니다.'},
+ pre:{n:'정밀도',num:['tp'],den:['tp','fp'],v:s=>[s.tp,s.tp+s.fp],e:s=>`정밀도 = TP / (TP + FP)\n       = ${s.tp} / (${s.tp} + ${s.fp})`,say:'구매로 예측한 고객 중 실제 구매한 비율입니다. 쿠폰 발송처럼 헛발송(FP)의 비용이 클 때 중요합니다.'},
+ rec:{n:'재현율',num:['tp'],den:['tp','fn'],v:s=>[s.tp,s.tp+s.fn],e:s=>`재현율 = TP / (TP + FN)\n       = ${s.tp} / (${s.tp} + ${s.fn})`,say:'실제 구매 고객 중 모델이 찾아낸 비율입니다. 사기 탐지나 질병 진단처럼 놓치는 것(FN)이 치명적일 때 중요합니다.'},
+ f1:{n:'F1',num:['tp'],den:['tp','fp','fn'],v:s=>[2*s.tp,2*s.tp+s.fp+s.fn],e:s=>`F1 = 2 × 정밀도 × 재현율 / (정밀도 + 재현율)\n   = 2TP / (2TP + FP + FN)\n   = ${2*s.tp} / (${2*s.tp} + ${s.fp} + ${s.fn})`,say:'정밀도와 재현율의 조화평균입니다. 둘 중 하나만 낮아도 크게 떨어져, 불균형 데이터에서 균형 잡힌 성능을 볼 때 씁니다.'}};
+const CM={sc:'bal',m:'acc'};
+const mval=(k,s)=>{const[a,b]=MET[k].v(s);return b?a/b:null};
+$('#c-bars').innerHTML=Object.keys(MET).map(k=>`<button data-k="${k}" aria-pressed="false"><span>${MET[k].n}</span><i><em></em></i><output></output></button>`).join('');
+function cmRender(){const s=SC[CM.sc],m=MET[CM.m];
+ ['tp','fn','fp','tn'].forEach(k=>{$('#c-'+k).textContent=s[k];const cell=document.querySelector(`.cell[data-c="${k}"]`);cell.classList.toggle('num',m.num.includes(k));cell.classList.toggle('den',m.den.includes(k)&&!m.num.includes(k))});
+ document.querySelectorAll('#c-bars button').forEach(b=>{const v=mval(b.dataset.k,s);b.setAttribute('aria-pressed',b.dataset.k===CM.m);b.querySelector('em').style.width=((v||0)*100)+'%';b.querySelector('output').textContent=v===null?'0*':v.toFixed(2)});
+ const v=mval(CM.m,s),ex=m.e(s),ln=ex.split('\n').pop(),ind=ln.slice(0,ln.indexOf('='));$('#c-formula').textContent=ex+`\n${ind}= ${v===null?'0 / 0 → 계산 불가 (sklearn은 0으로 처리하고 경고)':v.toFixed(3)}`;
+ $('#c-say').textContent=m.say+(CM.sc==='imb'?(CM.m==='acc'?' 지금 정확도 0.95는 구매 고객을 한 명도 찾지 못한 결과입니다.':' 정확도는 0.95지만 이 지표는 0입니다. 불균형 데이터에서는 정확도만 보면 안 됩니다.'):'');
+ $('#c-sc-label').textContent=s.label;
+ document.querySelectorAll('#c-sc button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===CM.sc))}
+$('#c-bars').addEventListener('click',e=>{const b=e.target.closest('button');if(b){CM.m=b.dataset.k;cmRender()}});
+$('#c-sc').addEventListener('click',e=>{const b=e.target.closest('button');if(b){CM.sc=b.dataset.s;cmRender()}});
+cmRender();
+
+/* ---------- 평가지표: ROC-AUC ---------- */
+const ROC=(()=>{const s=G.d.map(p=>({p:sig(p.x),y:p.y})),Pn=s.filter(a=>a.y).length,Nn=s.length-Pn,at=t=>{let tp=0,fp=0;s.forEach(a=>{if(a.p>=t)a.y?tp++:fp++});return[fp/Nn,tp/Pn]};
+ const pts=[[0,0],...[...new Set(s.map(a=>a.p))].sort((a,b)=>b-a).map(at),[1,1]];let auc=0;for(let i=1;i<pts.length;i++)auc+=(pts[i][0]-pts[i-1][0])*(pts[i][1]+pts[i-1][1])/2;return{at,pts,auc,t:.5}})();
+const mRoc=stage('#mRoc',(c,W,H)=>{const P=plot(c,W,H,[0,1],[0,1],'FPR (거짓 양성 비율)','TPR (재현율)',[0,.25,.5,.75,1],[0,.25,.5,.75,1],{l:44});
+ c.fillStyle=alpha(T.blue,.13);c.beginPath();c.moveTo(P.sx(0),P.sy(0));ROC.pts.forEach(p=>c.lineTo(P.sx(p[0]),P.sy(p[1])));c.lineTo(P.sx(1),P.sy(0));c.closePath();c.fill();
+ c.setLineDash([5,4]);c.strokeStyle=T.muted;c.lineWidth=1.3;c.beginPath();c.moveTo(P.sx(0),P.sy(0));c.lineTo(P.sx(1),P.sy(1));c.stroke();c.setLineDash([]);
+ txt(c,'무작위 (AUC 0.5)',P.sx(.62),P.sy(.5),{align:'left',size:11});
+ c.strokeStyle=T.blue;c.lineWidth=3;c.beginPath();ROC.pts.forEach((p,i)=>i?c.lineTo(P.sx(p[0]),P.sy(p[1])):c.moveTo(P.sx(p[0]),P.sy(p[1])));c.stroke();
+ txt(c,`AUC = ${ROC.auc.toFixed(3)}`,P.sx(.62),P.sy(.18),{align:'left',size:14,color:T.blue,weight:700});
+ const[fx,ty]=ROC.at(ROC.t);buddy(c,P.sx(fx),P.sy(ty),12,T.sun);
+ txt(c,`임계값 ${ROC.t.toFixed(2)}`,clamp(P.sx(fx)+14,P.b.l,P.b.r-70),P.sy(ty)+(ty>.9?16:-14),{align:'left',size:12,color:T.ink,weight:600});
+ $('#r-tpr').textContent=ty.toFixed(2);$('#r-fpr').textContent=fx.toFixed(2);$('#r-auc').textContent=ROC.auc.toFixed(3)},{ratio:.78,minH:260});
+bind('roc-t',x=>x.toFixed(2),x=>{ROC.t=x;mRoc.dirty=true});
 
 /* ---------- 시작 ---------- */
 tokens();
