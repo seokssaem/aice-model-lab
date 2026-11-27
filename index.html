@@ -463,7 +463,7 @@ model.n_estimators_          # 100</pre>
     </div>
     <div class="side">
       <ol class="steps"><li><span><b>L1/L2 규제</b>로 나무 하나의 영향력을 제한합니다.</span></li><li><span><b>가지치기</b>로 이득이 작은 분기를 제거합니다.</span></li><li><span><b>조기 종료</b>로 검증 오차가 나빠지면 학습을 멈춥니다.</span></li></ol>
-      <div class="bubble"><strong>시험 포인트</strong>병렬 처리로 빠르고 결측치를 자동으로 처리합니다. sklearn에 포함되지 않아 별도 설치가 필요합니다.</div>
+      <div class="bubble"><strong>시험 포인트</strong>병렬 처리로 빠르고 결측치를 자동으로 처리합니다. 시험 환경에는 이미 설치되어 있지만, 사이킷런(sklearn)이 아닌 별도 라이브러리라서 <code>from xgboost import XGBClassifier</code>처럼 xgboost에서 불러와야 합니다.</div>
 <pre>from xgboost import XGBClassifier
 
 model = XGBClassifier(
